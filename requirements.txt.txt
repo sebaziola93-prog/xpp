@@ -1,0 +1,11 @@
+discord.py
+python-dotenv
+aiohttp
+beautifulsoup4
+pytz
+psutil
+yt-dlp
+PyNaCl
+sentence-transformers
+torch
+emoji	
